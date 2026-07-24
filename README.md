@@ -1,5 +1,8 @@
 # mattpocock-skills (Claude Code marketplace)
 
+> [!WARNING]
+> **This repository is no longer maintained.** Please switch to [Oscaner/skills](https://github.com/Oscaner/skills).
+
 A thin [Claude Code plugin marketplace](https://docs.claude.com/en/docs/claude-code/plugin-marketplaces) wrapper around [mattpocock/skills](https://github.com/mattpocock/skills).
 
 The upstream repo ships a `plugin.json` but no `marketplace.json`, so it can't be installed directly with `/plugin marketplace add`. This repo supplies only the outer marketplace layer; the skills themselves are vendored as a git submodule and remain untouched.
